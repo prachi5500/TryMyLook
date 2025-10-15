@@ -1,11 +1,11 @@
 import React from 'react';
-import { Sliders } from 'lucide-react';
+// import { Sliders } from 'lucide-react';
 
 const IntensitySlider = ({ intensity, onIntensityChange, disabled }) => {
   return (
     <div className="intensity-section">
       <h2 className="section-title">
-        <Sliders size={24} />
+        {/* <Sliders size={24} /> */}
         Adjust Intensity
       </h2>
       

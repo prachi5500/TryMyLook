@@ -139,36 +139,20 @@ const ProfileScreen = ({ userData, onLogout }) => {
           <h3 style={{paddingBottom:'20px'}}>Account Actions</h3>
         </div>
 
-        <button 
-          className="profile-action-btn edit-btn"
-          onClick={() => toast.info('Edit profile feature coming soon!')}
-          style={{padding: '5px', 
-             background: 'transparent',
-            color:'black',
-            borderRadius:'12px',
-            fontSize:'1.2rem',
+        <div className="profile-actions">
+          <button
+            className="profile-action-btn edit-btn"
+            onClick={() => toast.info('Edit profile feature coming soon!')}
+          >
+            <Edit size={22} />
+            <span>Edit Profile</span>
+          </button>
 
-          }}
-        >
-          <Edit size={22} />
-          <span style={{padding:'3px  5px',}}>Edit Profile</span>
-        </button>
-
-        <button className="profile-action-btn logout-btn" onClick={handleLogout}
-        style={{padding: '5px', 
-             background: 'transparent',
-            color:'black',
-            borderRadius:'12px',
-            fontSize:'1.2rem',
-            marginLeft:'10px',
-            paddingLeft:'10px',
-            paddingRight:'15px',
-            fontWeight:'500',
-
-          }}>
-          <LogOut size={22} />
-          <span style={{padding:'3px  5px'}}>Logout</span>
-        </button>
+          <button className="profile-action-btn logout-btn" onClick={handleLogout}>
+            <LogOut size={22} />
+            <span>Logout</span>
+          </button>
+        </div>
       </div>
     </div>
   );

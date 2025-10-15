@@ -41,8 +41,20 @@ const SignUpScreen = ({ onNavigate, onSignUp }) => {
 
   return (
     <div className="screen gradient-bg">
+      <div className="floating-squares">
+        <div className="floating-square"></div>
+        <div className="floating-square"></div>
+        <div className="floating-square"></div>
+        <div className="floating-square"></div>
+        <div className="floating-square"></div>
+        <div className="floating-square"></div>
+        <div className="floating-square"></div>
+        <div className="floating-square"></div>
+        <div className="floating-square"></div>
+        <div className="floating-square"></div>
+      </div>
       <Header title="Create Account" onBack={() => onNavigate('welcome')} />
-      
+
       <div className="form-container">
         <div className="input-group">
           <User size={20} className="input-icon" />

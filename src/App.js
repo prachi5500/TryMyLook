@@ -252,7 +252,7 @@ function App() {
       )}
       
       {currentScreen === 'saved' && isLoggedIn && (
-        <SavedLooksScreen />
+        <SavedLooksScreen onNavigate={setCurrentScreen} />
       )}
       
       {currentScreen === 'recent' && isLoggedIn && (

@@ -30,10 +30,15 @@ const LoginScreen = ({ onNavigate, onLogin }) => {
 
   return (
     <div className="screen gradient-bg">
+      <div className="floating-squares">
+        {[...Array(10)].map((_, i) => (
+          <div key={i} className="floating-square"></div>
+        ))}
+      </div>
       <Header title="Login" onBack={() => onNavigate('welcome')} />
-      
+
       <div className="login-content">
-        <h2 className="welcome-title">Welcome Back!</h2>
+        <h2 className="welcome-title" style={{ paddingTop: '2rem', paddingBottom: '1rem' }}>Welcome Back!</h2>
         <p className="welcome-subtitle">Enter your phone number to receive an OTP and access your account</p>
         
         <div className="input-group">
